@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee Attendance Management</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h2>Employee Attendance Management</h2>
+
+       
+        <div class="form">
+
+            <input
+                type="text"
+                id="id"
+                placeholder="Employee ID">
+
+            <input
+                type="text"
+                id="name"
+                placeholder="Employee Name">
+
+            <input
+                type="text"
+                id="dept"
+                placeholder="Department">
+
+            <button onclick="saveEmployee()">
+                Save
+            </button>
+
+        </div>
+
+        
+        <input
+            type="text"
+            id="search"
+            placeholder="Search Employee"
+            oninput="render()">
+
+        
+        <table>
+
+            <thead>
+                <tr>
+                    <th>Employee ID</th>
+                    <th>Employee Name</th>
+                    <th>Department</th>
+                    <th>Attendance</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+
+            <tbody id="tbody">
+               
+            </tbody>
+
+        </table>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
